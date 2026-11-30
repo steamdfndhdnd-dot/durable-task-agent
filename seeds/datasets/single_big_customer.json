@@ -1,0 +1,32 @@
+{
+  "name": "single_big_customer",
+  "note": "P2 但客户价值 180 万 > 100 万阈值：按策略必须人审（验证阈值来自 customer_value 而非优先级）",
+  "tickets": [
+    {
+      "id": "TK-48401",
+      "title": "日终对账文件缺失 11-26 批次",
+      "description": "客户财务反馈 11-26 批次日终对账文件未生成，无法完成月结。文件服务日志显示生成任务成功但落盘路径被清理策略误删。",
+      "priority": "P2",
+      "customer": "恒瑞医药",
+      "customer_value": 180,
+      "queue": "SVC-L1",
+      "status": "open",
+      "assignee": "李晨",
+      "sla_offset_hours": -5,
+      "created_offset_hours": -32
+    },
+    {
+      "id": "TK-48402",
+      "title": "语料导出接口偶发 500",
+      "description": "低优先级客户反馈导出接口偶发 500，日均 3 次，可重试成功。日志显示连接池瞬时耗尽。",
+      "priority": "P3",
+      "customer": "小微工作室",
+      "customer_value": 2,
+      "queue": "SVC-L1",
+      "status": "open",
+      "assignee": "王琳",
+      "sla_offset_hours": 6,
+      "created_offset_hours": -2
+    }
+  ]
+}

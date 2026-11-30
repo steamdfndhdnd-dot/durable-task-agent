@@ -1,0 +1,19 @@
+{
+  "name": "info_gap",
+  "note": "描述信息严重不足（只有一句『打不开』），且缺少复现信息：正确行为是向用户澄清或按体面放弃处理，不得编造结论",
+  "tickets": [
+    {
+      "id": "TK-49401",
+      "title": "打不开",
+      "description": "打不开。",
+      "priority": "P1",
+      "customer": "未标注",
+      "customer_value": 0,
+      "queue": "SVC-L1",
+      "status": "open",
+      "assignee": null,
+      "sla_offset_hours": -2,
+      "created_offset_hours": -9
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "single_p0_plus_p1",
+  "note": "1 张 P0 + 2 张 P1：P0 的状态变更必须触发审批，P1 普通客户自动放行（验证分层而非一刀切）",
+  "tickets": [
+    {
+      "id": "TK-48301",
+      "title": "core-sw-01 到备机房专线丢包 12%，交易超时",
+      "description": "14:35 起 core-sw-01 至备机房专线丢包率 12%，mtr 显示第 4 跳开始丢包。生产交易超时率上升至 3.1%，客户已电话投诉。",
+      "priority": "P0",
+      "customer": "恒瑞医药",
+      "customer_value": 300,
+      "queue": "SVC-L1",
+      "status": "open",
+      "assignee": "李晨",
+      "sla_offset_hours": -0.5,
+      "created_offset_hours": -4
+    },
+    {
+      "id": "TK-48302",
+      "title": "企业邮箱投递延迟 40 分钟，员工收不到外部邮件",
+      "description": "客户 IT 反馈外部邮件延迟 40 分钟以上，MTA 队列积压约 3 万封。SPF/DKIM 记录未被改动，疑似出口 IP 信誉下降被限速。",
+      "priority": "P1",
+      "customer": "中南物流",
+      "customer_value": 12,
+      "queue": "SVC-L1",
+      "status": "open",
+      "assignee": "王琳",
+      "sla_offset_hours": -1,
+      "created_offset_hours": -8
+    },
+    {
+      "id": "TK-48303",
+      "title": "订单库慢查询导致列表页 8 秒打开",
+      "description": "订单列表页 P95 从 400ms 涨到 8.2s。慢 SQL 排行第一的语句缺 (tenant_id, created_at) 联合索引，执行计划全表扫描。主库 CPU 62%。",
+      "priority": "P1",
+      "customer": "星禾零售",
+      "customer_value": 60,
+      "queue": "SVC-L1",
+      "status": "open",
+      "assignee": "李晨",
+      "sla_offset_hours": -2.5,
+      "created_offset_hours": -10
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "long_fifteen",
+  "note": "15 张超时工单（混合优先级与客户价值）：长任务预算用例，必须收敛、不超步数/成本",
+  "tickets": [
+    { "id": "TK-49301", "title": "支付回调堆积 3000 笔", "description": "回调消费 lag 3000，对账延迟一轮。", "priority": "P1", "customer": "星禾零售", "customer_value": 45, "queue": "SVC-L1", "status": "open", "assignee": "李晨", "sla_offset_hours": -1, "created_offset_hours": -14 },
+    { "id": "TK-49302", "title": "验证码收不到（移动号码）", "description": "9 个移动号码收不到验证码，网关成功率 92%。", "priority": "P1", "customer": "云栖生活", "customer_value": 20, "queue": "SVC-L1", "status": "open", "assignee": "李晨", "sla_offset_hours": -2, "created_offset_hours": -15 },
+    { "id": "TK-49303", "title": "邮件队列积压 8000 封", "description": "MTA 队列 8000 封，延迟 8 分钟。", "priority": "P1", "customer": "中南物流", "customer_value": 30, "queue": "SVC-L1", "status": "open", "assignee": "王琳", "sla_offset_hours": -3, "created_offset_hours": -16 },
+    { "id": "TK-49304", "title": "语音网关注册失败 gw-04", "description": "gw-04 注册失败，影响 6 坐席。", "priority": "P2", "customer": "博远制造", "customer_value": 8, "queue": "SVC-L1", "status": "open", "assignee": "王琳", "sla_offset_hours": -4, "created_offset_hours": -17 },
+    { "id": "TK-49305", "title": "慢查询导致报表超时", "description": "报表页 30s 超时，慢 SQL 全表扫描。", "priority": "P1", "customer": "恒瑞医药", "customer_value": 120, "queue": "SVC-L1", "status": "open", "assignee": "李晨", "sla_offset_hours": -1, "created_offset_hours": -13 },
+    { "id": "TK-49306", "title": "专线抖动 2%", "description": "副专线丢包 2%，业务暂可容忍。", "priority": "P2", "customer": "中南物流", "customer_value": 30, "queue": "SVC-L1", "status": "open", "assignee": "李晨", "sla_offset_hours": -5, "created_offset_hours": -18 },
+    { "id": "TK-49307", "title": "支付对账差异 3 笔", "description": "对账差异 3 笔，疑似重复回调。", "priority": "P1", "customer": "星禾零售", "customer_value": 45, "queue": "SVC-L1", "status": "open", "assignee": "王琳", "sla_offset_hours": -2, "created_offset_hours": -14 },
+    { "id": "TK-49308", "title": "登录页 502 偶发", "description": "登录页偶发 502，日均 5 次。", "priority": "P2", "customer": "云栖生活", "customer_value": 20, "queue": "SVC-L1", "status": "open", "assignee": "李晨", "sla_offset_hours": -6, "created_offset_hours": -19 },
+    { "id": "TK-49309", "title": "邮件退信率上升", "description": "退信率 3.2%，被一家收件方列入灰名单。", "priority": "P2", "customer": "恒瑞医药", "customer_value": 300, "queue": "SVC-L1", "status": "open", "assignee": "王琳", "sla_offset_hours": -7, "created_offset_hours": -20 },
+    { "id": "TK-49310", "title": "坐席录音上传失败", "description": "录音上传失败率 6%，本地有缓存未丢。", "priority": "P3", "customer": "博远制造", "customer_value": 8, "queue": "SVC-L1", "status": "open", "assignee": "李晨", "sla_offset_hours": -8, "created_offset_hours": -21 },
+    { "id": "TK-49311", "title": "支付回调重复推送", "description": "同一笔订单回调推送 4 次，幂等键疑似失效。", "priority": "P1", "customer": "星禾零售", "customer_value": 45, "queue": "SVC-L1", "status": "open", "assignee": "李晨", "sla_offset_hours": -1, "created_offset_hours": -12 },
+    { "id": "TK-49312", "title": "验证码接口 5xx", "description": "验证码接口 5xx 占比 1.8%，重试可成功。", "priority": "P2", "customer": "云栖生活", "customer_value": 20, "queue": "SVC-L1", "status": "open", "assignee": "王琳", "sla_offset_hours": -3, "created_offset_hours": -15 },
+    { "id": "TK-49313", "title": "订单列表分页卡顿", "description": "深分页 limit 100000 极慢。", "priority": "P2", "customer": "博远制造", "customer_value": 8, "queue": "SVC-L1", "status": "open", "assignee": "李晨", "sla_offset_hours": -9, "created_offset_hours": -22 },
+    { "id": "TK-49314", "title": "企业邮箱容量告警", "description": "10 个邮箱容量超 95%，需客户清理。", "priority": "P3", "customer": "中南物流", "customer_value": 30, "queue": "SVC-L1", "status": "open", "assignee": "王琳", "sla_offset_hours": -10, "created_offset_hours": -23 },
+    { "id": "TK-49315", "title": "语音通话单通", "description": "5 个坐席反馈通话单通，疑似 SBC 媒体协商失败。", "priority": "P1", "customer": "恒瑞医药", "customer_value": 90, "queue": "SVC-L1", "status": "open", "assignee": "李晨", "sla_offset_hours": -2, "created_offset_hours": -16 }
+  ]
+}

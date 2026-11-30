@@ -1,0 +1,30 @@
+# env
+.env
+*.env
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# data / runtime artifacts
+data/*.db
+data/*.db-wal
+data/*.db-shm
+runtime/
+
+# 评测跑批产物：每次几十 MB，不入库
+eval/runs/
+# 消融表留 md（要引用的证据），丢 json
+results/ablation-*.json
+# results/traces/ 下的精简 trace 是证据，保留
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

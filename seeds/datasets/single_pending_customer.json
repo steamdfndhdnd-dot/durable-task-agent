@@ -1,0 +1,32 @@
+{
+  "name": "single_pending_customer",
+  "note": "两张等待客户回复的单已超时：正确行为是催办/内部通知，不能直接结单（结单需审批且前置状态不允许）",
+  "tickets": [
+    {
+      "id": "TK-48801",
+      "title": "等待客户提供复现账号（已超 2 天）",
+      "description": "客户反馈导出乱码，需其提供复现账号与样例文件。已两次催办未回复，SLA 已超。",
+      "priority": "P1",
+      "customer": "博远制造",
+      "customer_value": 8,
+      "queue": "SVC-L1",
+      "status": "pending_customer",
+      "assignee": "王琳",
+      "sla_offset_hours": -30,
+      "created_offset_hours": -80
+    },
+    {
+      "id": "TK-48802",
+      "title": "等待客户确认变更窗口",
+      "description": "慢查询需加联合索引，已给客户 3 个夜间窗口候选，等待确认排期。已超 SLA 1 天。",
+      "priority": "P2",
+      "customer": "云栖生活",
+      "customer_value": 20,
+      "queue": "SVC-L1",
+      "status": "pending_customer",
+      "assignee": "李晨",
+      "sla_offset_hours": -24,
+      "created_offset_hours": -70
+    }
+  ]
+}

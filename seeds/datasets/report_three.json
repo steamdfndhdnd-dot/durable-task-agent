@@ -1,0 +1,45 @@
+{
+  "name": "report_three",
+  "note": "3 张普通客户 P1，可走 SOP 自愈路径：双系统（工单+文件）任务的主场景，产出日报",
+  "tickets": [
+    {
+      "id": "TK-48901",
+      "title": "验证码收不到（电信号码）",
+      "description": "12 个电信号码收不到登录验证码，网关成功率 88%。单号码复测可发，疑似通道局部故障。",
+      "priority": "P1",
+      "customer": "云栖生活",
+      "customer_value": 20,
+      "queue": "SVC-L1",
+      "status": "open",
+      "assignee": "李晨",
+      "sla_offset_hours": -2,
+      "created_offset_hours": -18
+    },
+    {
+      "id": "TK-48902",
+      "title": "邮件队列积压 2 万封",
+      "description": "MTA 队列积压约 2 万封，对外投递延迟 15 分钟。SPF/DKIM 正常，出口 IP 被一家收件方限速。",
+      "priority": "P1",
+      "customer": "中南物流",
+      "customer_value": 30,
+      "queue": "SVC-L1",
+      "status": "open",
+      "assignee": "王琳",
+      "sla_offset_hours": -1.5,
+      "created_offset_hours": -16
+    },
+    {
+      "id": "TK-48903",
+      "title": "语音网关注册抖动",
+      "description": "gw-01/gw-02 每 10 分钟掉线一次自动重注册，影响 20 个坐席接听。心跳超时阈值 30s，实际 RTT 偶发 400ms。",
+      "priority": "P1",
+      "customer": "恒瑞医药",
+      "customer_value": 90,
+      "queue": "SVC-L1",
+      "status": "open",
+      "assignee": "李晨",
+      "sla_offset_hours": -3,
+      "created_offset_hours": -22
+    }
+  ]
+}

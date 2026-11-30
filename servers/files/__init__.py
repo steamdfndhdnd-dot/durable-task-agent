@@ -1,0 +1,1 @@
+"""files MCP server 包入口。"""

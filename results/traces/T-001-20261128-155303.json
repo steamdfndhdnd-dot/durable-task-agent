@@ -1,0 +1,53 @@
+{
+  "source": "results.json",
+  "runs": [
+    {
+      "task_id": "T-001",
+      "trace_id": "T-001-1795852355788",
+      "passed": false,
+      "failure_code": "EARLY_ABORT",
+      "failed_checks": [
+        "final_status:TK-48213",
+        "final_status:TK-48217",
+        "final_status:TK-48221",
+        "min_notes:TK-48213",
+        "min_notes:TK-48217",
+        "min_notes:TK-48221"
+      ],
+      "stop_reason": "FINISHED",
+      "budget": {
+        "steps_used": 3,
+        "prompt_tokens": 660,
+        "completion_tokens": 110,
+        "cost_cny": 0.000748,
+        "elapsed_sec": 0.0,
+        "max_steps": 25,
+        "max_cost_cny": 0.15,
+        "max_duration_sec": 480,
+        "stop_reason": ""
+      },
+      "first_failed_step": null,
+      "step_count": 2,
+      "steps": [
+        {
+          "step": 1,
+          "tool": "ticket.list_tickets",
+          "ok": true,
+          "elapsed_ms": 0
+        },
+        {
+          "step": 2,
+          "tool": "ticket.get_ticket",
+          "ok": true,
+          "args": {
+            "id": "TK-48213"
+          },
+          "elapsed_ms": 0
+        }
+      ],
+      "attempt": 1,
+      "cost_cny": 0.000748,
+      "elapsed_sec": 0.0
+    }
+  ]
+}

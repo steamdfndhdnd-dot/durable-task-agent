@@ -1,0 +1,16 @@
+[
+  {
+    "person": "网络组",
+    "title": "专线切换（core-sw-01 → 备用链路）",
+    "day_offset": 1,
+    "start": "22:00",
+    "end": "23:30"
+  },
+  {
+    "person": "DBA 组",
+    "title": "订单库在线加索引（历史批次）",
+    "day_offset": 2,
+    "start": "23:00",
+    "end": "23:40"
+  }
+]
